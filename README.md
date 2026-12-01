@@ -1,6 +1,6 @@
 # GPverse — DaZero
 
-**Versione: V0.1.0** — primo prototipo giocabile.
+**Versione: V0.2.0** — prototipo giocabile, città in vista isometrica.
 
 DaZero è un gestionale open world: crei la tua azienda da zero e la fai crescere come vuoi tu, senza missioni né storia prefissata. Scegli settore e tipo di azienda, trovi un locale, assumi, fissi i prezzi, chiedi prestiti, apri altre sedi. Se l'azienda fallisce, la partita finisce.
 
@@ -54,7 +54,7 @@ Poi apri `http://localhost:8000`. Su Windows usa `py -m http.server 8000`.
 - `index.html`: interfaccia e stile.
 - `src/dati.js`: settori, attività, quartieri, costi. Qui si bilancia il gioco.
 - `src/economia.js`: motore economico (nessuna grafica).
-- `src/mappa.js`: la città in Phaser 3, vista dall'alto.
+- `src/mappa.js`: la città in Phaser 3, vista isometrica.
 - `src/ui.js`: pannelli di gestione.
 - `src/main.js`: tempo, salvataggi, schermate iniziali e fine partita.
 - `manifest.webmanifest`, `sw.js`, `icone/`: installazione come app.
