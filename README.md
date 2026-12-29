@@ -54,6 +54,7 @@ Poi apri `http://localhost:8000`. Su Windows usa `py -m http.server 8000`.
 - `index.html`: interfaccia e stile.
 - `src/dati.js`: settori, attività, quartieri, costi. Qui si bilancia il gioco.
 - `src/economia.js`: motore economico (nessuna grafica).
+- `src/sprite.js`: i disegni in pixel art (case, negozi, piazza, stazione, auto, persone).
 - `src/mappa.js`: la città in Phaser 3, vista isometrica.
 - `src/ui.js`: pannelli di gestione.
 - `src/main.js`: tempo, salvataggi, schermate iniziali e fine partita.
@@ -62,7 +63,7 @@ Poi apri `http://localhost:8000`. Su Windows usa `py -m http.server 8000`.
 
 ## Grafica
 
-Per ora edifici, strade e persone sono disegnati dal codice come segnaposto. Le grafiche definitive arriveranno da Arena AI: istruzioni e prompt in `docs/STILE.md`.
+Edifici, strade, persone e veicoli sono in pixel art disegnata dal codice (`src/sprite.js`), con la luce che cambia tra giorno e notte. Eventuali grafiche future possono arrivare da Arena AI: istruzioni e prompt in `docs/STILE.md`.
 
 ## Versionamento
 
