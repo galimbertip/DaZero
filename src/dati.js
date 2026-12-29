@@ -3,7 +3,7 @@
 
 var DZ = (typeof window !== 'undefined' ? (window.DZ = window.DZ || {}) : (globalThis.DZ = globalThis.DZ || {}));
 
-DZ.VERSIONE = 'V0.2.1';
+DZ.VERSIONE = 'V0.3.0';
 DZ.CITTA = 'Vallerossa';
 
 // Settori e tipi di azienda.

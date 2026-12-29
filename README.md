@@ -1,6 +1,6 @@
 # GPverse — DaZero
 
-**Versione: V0.2.1** — prototipo giocabile, città in vista isometrica.
+**Versione: V0.3.0** — prototipo giocabile, città in vista isometrica.
 
 DaZero è un gestionale open world: crei la tua azienda da zero e la fai crescere come vuoi tu, senza missioni né storia prefissata. Scegli settore e tipo di azienda, trovi un locale, assumi, fissi i prezzi, chiedi prestiti, apri altre sedi. Se l'azienda fallisce, la partita finisce.
 
